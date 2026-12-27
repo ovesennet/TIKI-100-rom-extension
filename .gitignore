@@ -1,0 +1,6 @@
+__pycache__/
+*.rom
+*.u10
+*.bin
+listing.txt
+build/
