@@ -165,7 +165,7 @@ python tools/build.py
 
 Always burn the `.rom` files. The `.bin` files in `build/` are an intermediate step: `tikirom-new.bin` has the wrong checksum, and gives "ROM FEIL".
 
-The original monitor ROM is © Per B. Jensen / Tiki-Data A/S. The source in `src/` and the ROM files made from it hold that code.
+The original monitor ROM is © Per B. Jensen / Tiki-Data A/S. The source in `src/` and the ROM files made from it hold that code. See [Licence](#licence).
 
 ## Which file for which chip
 
@@ -268,3 +268,8 @@ cmd /c "cd build && copy /b first.rom+second.rom+third.rom+fourth.rom eprom\u10-
 ```
 
 All four must be made for the same socket: monitor ROMs for U10, extension ROMs for U9.
+
+## Licence
+
+- **The extension ROM and the tools** ([`ext/`](ext/) and [`tools/`](tools/)) are licensed under the **GNU General Public License version 3 or later** (`GPL-3.0-or-later`), see [ext/LICENSE](ext/LICENSE) and [tools/LICENSE](tools/LICENSE). `build/tikiext.rom` and the `u9-` files hold only code from `ext/`.
+- **The monitor ROM** ([`src/`](src/), and the ROM files built from it) is not covered by that licence. The original code is © Per B. Jensen / Tiki-Data A/S.

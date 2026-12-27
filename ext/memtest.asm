@@ -1,3 +1,4 @@
+; SPDX-License-Identifier: GPL-3.0-or-later
 ; Memory test: 64K main RAM and 32K graphics RAM.
 ;
 ; It uses registers only, so it also works, and shows its result, when RAM is bad:

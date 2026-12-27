@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Test the extension ROM for socket U9 in a small emulator, with both monitor ROMs.
 Usage: python check_ext.py    Run build.py first. Takes about 40 seconds.
 

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Assemble src/ twice and ext/ once into build/:
   tikirom-2.03w.rom  must be exactly the original, CRC32 79662476
   tikirom-new.rom    2.04ar; the checksum byte is set here

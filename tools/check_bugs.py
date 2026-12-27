@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Show each bug on 2.03 W and that the new ROM fixes it.
 Usage: python check_bugs.py [rom]    Run build.py first: this tests build/tikirom-new.rom"""
 import random, sys

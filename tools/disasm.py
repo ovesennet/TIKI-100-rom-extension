@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Linear disassembly with run-time addresses.   pip install z80dis
 Usage: python disasm.py [rom] > listing.txt
 Data (key tables, text after CALL F2D6, init tables, font) is disassembled as code."""

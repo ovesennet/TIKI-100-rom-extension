@@ -1,3 +1,4 @@
+; SPDX-License-Identifier: GPL-3.0-or-later
 ; Boot choice. Runs in RAM (EXT_RAM) after the banner and any error texts, in place of
 ; the monitor's own boot. ROMs off, interrupts on.
 ;

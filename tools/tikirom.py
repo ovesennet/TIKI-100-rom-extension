@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Shared helpers: load the original ROM, map ROM offsets to run-time addresses, checksum."""
 import sys, zlib
 from pathlib import Path

@@ -1,3 +1,4 @@
+; SPDX-License-Identifier: GPL-3.0-or-later
 ; Test menu: keyboard, sound, picture, memory and a game. T held at start-up. Runs in RAM
 ; (EXT_RAM) after the banner, in place of the monitor's own boot, with the ROMs off
 ; and interrupts on. Nothing is written to any disk.

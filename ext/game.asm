@@ -1,3 +1,4 @@
+; SPDX-License-Identifier: GPL-3.0-or-later
 ; Game: ORMEN LANGE, a snake. From the test menu, so it runs in RAM (EXT_RAM) with the
 ; ROMs off and interrupts on. 4 colours, 32 x 25 cells of 16 x 10 dots; the top row is
 ; text. The snake is kept in the map: each of its cells holds the direction to the next

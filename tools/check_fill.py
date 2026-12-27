@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Compare the faster fill routine with 2.03 W: every fill must leave the same graphics,
 memory, registers and I/O, and every control code the same screen.
 Usage: python check_fill.py    Run build.py first: this tests build/tikirom-new.rom"""

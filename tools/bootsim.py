@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Run the ROM's own disk boot (F003) in emu.py, with the disk routines and the
 keyboard replaced by stand-ins at their jump table addresses."""
 from emu import Tiki

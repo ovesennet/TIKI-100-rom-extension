@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Small Tiki-100 stand-in for running ROM code.   pip install z80
 CPU, memory map and system register only. All other ports read FF and nothing
 interrupts, so passing here does not prove that it works on a real machine."""

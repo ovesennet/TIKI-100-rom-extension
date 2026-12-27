@@ -1,3 +1,4 @@
+; SPDX-License-Identifier: GPL-3.0-or-later
 ; TIKI-100 extension ROM 1.0.0 for socket U9 (2000-3FFF).
 ; Build: python tools/build.py -> build/tikiext.rom
 ;

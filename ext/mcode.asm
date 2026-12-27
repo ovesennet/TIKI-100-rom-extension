@@ -1,3 +1,4 @@
+; SPDX-License-Identifier: GPL-3.0-or-later
 ; Machine code monitor. Runs in ROM (U9), so all of RAM stays free for the program.
 ;
 ; It starts when K is held at start-up, and at RST 38 (byte FF): the monitor ROM's own
